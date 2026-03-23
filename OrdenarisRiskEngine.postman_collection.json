@@ -1,0 +1,206 @@
+{
+  "info": {
+    "_postman_id": "42116415-a8f0-4647-91d3-363c360c8e56",
+    "name": "OrdenarisRiskEngine",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "11971779",
+    "_collection_link": "https://go.postman.co/collection/11971779-42116415-a8f0-4647-91d3-363c360c8e56?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Deduda_Activa",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"empresaId\": \"123_ABC_1\",\r\n  \"montoSolicitado\": 900000,\r\n  \"producto\": \"LINEA_OPERATIVA\",\r\n  \"fechaSolicitud\": \"2026-03-21\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url_dev}}riesgo/evaluar",
+          "host": [
+            "{{url_dev}}riesgo"
+          ],
+          "path": [
+            "evaluar"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Solicitud_Ventas",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"empresaId\": \"123_ABC_2\",\r\n  \"montoSolicitado\": 500000,\r\n  \"producto\": \"LINEA_OPERATIVA\",\r\n  \"fechaSolicitud\": \"2026-03-21\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url_dev}}riesgo/evaluar",
+          "host": [
+            "{{url_dev}}riesgo"
+          ],
+          "path": [
+            "evaluar"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Empresa_Nueva",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"empresaId\": \"123_ABC_3\",\r\n  \"montoSolicitado\": 500000,\r\n  \"producto\": \"LINEA_OPERATIVA\",\r\n  \"fechaSolicitud\": \"2026-03-21\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url_dev}}riesgo/evaluar",
+          "host": [
+            "{{url_dev}}riesgo"
+          ],
+          "path": [
+            "evaluar"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Demanda_Legal",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"empresaId\": \"123_ABC_4\",\r\n  \"montoSolicitado\": 500000,\r\n  \"producto\": \"LINEA_OPERATIVA\",\r\n  \"fechaSolicitud\": \"2026-03-21\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8088/riesgo/evaluar",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8088",
+          "path": [
+            "riesgo",
+            "evaluar"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Historial_Excelente",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"empresaId\": \"123_ABC_5\",\r\n  \"montoSolicitado\": 500000,\r\n  \"producto\": \"LINEA_OPERATIVA\",\r\n  \"fechaSolicitud\": \"2026-03-21\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8088/riesgo/evaluar",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8088",
+          "path": [
+            "riesgo",
+            "evaluar"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Producto_Estricto",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"empresaId\": \"123_ABC_6\",\r\n  \"montoSolicitado\": 500000,\r\n  \"producto\": \"ARRENDAMIENTO_FINANCIERO\",\r\n  \"fechaSolicitud\": \"2026-03-21\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8088/riesgo/evaluar",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8088",
+          "path": [
+            "riesgo",
+            "evaluar"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "url_dev",
+      "value": ""
+    }
+  ]
+}
