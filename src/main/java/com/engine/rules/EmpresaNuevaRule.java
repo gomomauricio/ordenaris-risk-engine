@@ -32,5 +32,11 @@ public class EmpresaNuevaRule implements RiesgoRule
  
 	}
 
+	@Override
+	public int getPrioridad() {
+		// TODO Auto-generated method stub
+		return 1;
+	}
+
 	 
 }

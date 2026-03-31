@@ -29,6 +29,12 @@ public class DeudaActivaRule implements RiesgoRule
         } 
 	}
 
+	@Override
+	public int getPrioridad() {
+		// TODO Auto-generated method stub
+		return 7;
+	}
+
 	 
 
 }

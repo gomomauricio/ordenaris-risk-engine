@@ -30,5 +30,11 @@ public class DemandaLegalAbiertaRule implements RiesgoRule
  
 	}
 
+	@Override
+	public int getPrioridad() {
+		// TODO Auto-generated method stub
+		return 6;
+	}
+
 	 
 }
